@@ -1,0 +1,16 @@
+# Test output
+test-results.xml
+TestResults/
+
+# Release builds
+*.zip
+dist/
+
+# Editors and OS
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

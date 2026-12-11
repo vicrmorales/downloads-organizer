@@ -1,0 +1,38 @@
+name: Bug report
+description: A file went to the wrong place, or the organizer did not work.
+labels: [bug]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File name
+      description: The name of the file (or a similar one if the real name is private).
+      placeholder: CTRL8_R_3.17.2.46614_2026-11-27.zip
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: Where it went
+      placeholder: Downloads\Archives
+  - type: input
+    id: expected
+    attributes:
+      label: Where you expected it
+      placeholder: Downloads\Firmware\CTRL8\3.17
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [English, Português (Brasil), Español, 中文 (简体)]
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: Relevant lines from %LOCALAPPDATA%\DownloadsOrganizer\log.txt
+      render: text

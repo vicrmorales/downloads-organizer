@@ -1,0 +1,16 @@
+name: Feature request
+description: A new rule, file type, language or option.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to organize differently?
+      placeholder: Files like XYZ_v2.1.bin should go to Firmware\XYZ\2.1
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example file names
+      render: text
